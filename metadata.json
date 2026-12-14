@@ -1,0 +1,8 @@
+{
+  "name": "Meridian Health",
+  "description": "Hospital appointment booking portal with validated localStorage and sessionStorage persistence, strict input sanitization, and benchmarked storage diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
